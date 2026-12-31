@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the splash icon, the Musify M mark; LaunchIntro.kt draws the same shape to morph it into home's logo -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="235dp"
+    android:height="235dp"
+    android:viewportWidth="235"
+    android:viewportHeight="235">
+        <path
+            android:pathData="M66 174V62H90L118 118L146 62H170V174H146V126L118 148L90 126V174Z"
+            android:fillColor="#FF2A1F"
+            android:strokeColor="#5C0006"
+            android:strokeWidth="19"
+            android:strokeLineJoin="round" />
+</vector>

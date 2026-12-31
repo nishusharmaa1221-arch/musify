@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Musify Glass launcher art: frosted-glass squircle, red M wave, top highlight (iPhone-style) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M30,22h48a14,14 0,0 1,14 14v36a14,14 0,0 1,-14 14H30a14,14 0,0 1,-14 -14V36a14,14 0,0 1,14 -14z"
+        android:fillColor="#33FFFFFF" android:strokeColor="#80FFFFFF" android:strokeWidth="1.6"/>
+    <path android:pathData="M24,40c10,-8 34,-11 60,-6l-4,7c-22,-4 -42,-2 -52,5z" android:fillColor="#4DFFFFFF"/>
+    <path android:pathData="M27,72C33,48 39,42 45,54c4,8 8,14 12,14s8,-6 12,-14c6,-12 12,-6 15,18"
+        android:fillColor="#00000000" android:strokeColor="#FF2D2D" android:strokeWidth="7"
+        android:strokeLineCap="round"/>
+    <path android:pathData="M27,70C33,47 39,41 45,53c4,8 8,13 12,13s8,-5 12,-13c6,-12 12,-6 15,17"
+        android:fillColor="#00000000" android:strokeColor="#FFD9D9" android:strokeWidth="1.8"
+        android:strokeLineCap="round"/>
+</vector>

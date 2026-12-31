@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v1.2.2: default icon = the owner's own green 3D M + note badge (ic_launcher_mark)
+     on black; the white M remains the monochrome/themed layer and an in-app alternate style. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_launcher_background"/>
+    <foreground android:drawable="@drawable/ic_launcher_mark"/>
+    <monochrome android:drawable="@drawable/ic_launcher_m"/>
+</adaptive-icon>

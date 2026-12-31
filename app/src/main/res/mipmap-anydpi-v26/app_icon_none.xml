@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- no-logo launcher icon: plain black, no mark -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/app_icon_black" />
+    <foreground android:drawable="@drawable/ic_launcher_none" />
+</adaptive-icon>
